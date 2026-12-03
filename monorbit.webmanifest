@@ -1,0 +1,18 @@
+{
+  "id": "./",
+  "name": "Monorbit",
+  "short_name": "Monorbit",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#080d26",
+  "theme_color": "#222b42",
+  "icons": [
+    {
+      "src": "monorbit-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
